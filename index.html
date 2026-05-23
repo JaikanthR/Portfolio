@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Jaikanth R</title>
+  <meta name="description" content="Jaikanth R — a front-end developer and designer building accessible, responsive web experiences. Explore projects, skills, and get in touch.">
+  <meta name="keywords" content="Jaikanth R, portfolio, front-end developer, web designer, accessible web">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jaikanth R — Designer & Developer">
+  <meta property="og:description" content="Accessible, responsive portfolio showcasing projects and skills.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="/assets/og-image.png">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Jaikanth R</a>
+
+      <button class="nav-toggle" id="navToggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" role="navigation" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="hero container" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Hi, I’m Jaikanth — designer & developer</h1>
+      <p class="lead">I build accessible, responsive interfaces that people love to use.</p>
+      <p>
+        <a class="btn primary" href="projects.html">View Projects</a>
+        <a class="btn" href="contact.html">Get in touch</a>
+      </p>
+    </section>
+
+    <section class="summary container" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">About Me</h2>
+      <article>
+        <p>I'm a front-end developer focused on accessibility, performance, and clean design. I enjoy turning complex problems into simple, beautiful experiences.</p>
+      </article>
+    </section>
+
+    <section class="projects-preview container" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected Projects</h2>
+      <div class="grid projects-grid">
+        <article class="card project-card" aria-labelledby="p1-title">
+          <img src="https://via.placeholder.com/800x450" alt="Screenshot of Project One"/>
+          <div class="card-body">
+            <h3 id="p1-title">Project One</h3>
+            <p>Accessible design system and component library.</p>
+            <p><a class="card-link" href="projects.html#project-one">Details</a></p>
+          </div>
+        </article>
+
+        <article class="card project-card" aria-labelledby="p2-title">
+          <img src="https://via.placeholder.com/800x450" alt="Screenshot of Project Two"/>
+          <div class="card-body">
+            <h3 id="p2-title">Project Two</h3>
+            <p>Performance-focused marketing site with smooth animations.</p>
+            <p><a class="card-link" href="projects.html#project-two">Details</a></p>
+          </div>
+        </article>
+
+        <article class="card project-card" aria-labelledby="p3-title">
+          <img src="https://via.placeholder.com/800x450" alt="Screenshot of Project Three"/>
+          <div class="card-body">
+            <h3 id="p3-title">Project Three</h3>
+            <p>Responsive web app with offline-first features.</p>
+            <p><a class="card-link" href="projects.html#project-three">Details</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-preview container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Have a project or idea? <a href="contact.html">Send a message</a> — I respond within a few business days.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jaikanth R. Designed with accessibility in mind.</p>
+      <ul class="social-list" aria-label="Social links">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

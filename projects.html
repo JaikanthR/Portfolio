@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Projects — Jaikanth R</title>
+  <meta name="description" content="Projects by Jaikanth R — accessible, responsive web projects with performance in mind.">
+  <meta name="keywords" content="portfolio, projects, accessible web, responsive">
+
+  <meta property="og:title" content="Projects — Jaikanth R">
+  <meta property="og:description" content="A showcase of accessible, responsive projects.">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Jaikanth R</a>
+      <button class="nav-toggle" id="navToggleProjects" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" role="navigation" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="container" aria-labelledby="projects-heading">
+      <h1 id="projects-heading">Projects</h1>
+
+      <div class="grid projects-grid">
+        <article id="project-one" class="card project-card" aria-labelledby="proj1-title">
+          <img src="https://via.placeholder.com/1200x700" alt="Project One screenshot">
+          <div class="card-body">
+            <h2 id="proj1-title">Project One</h2>
+            <p>An accessible component library and design system used across multiple products.</p>
+            <a class="card-link" href="#">Live demo</a>
+          </div>
+        </article>
+
+        <article id="project-two" class="card project-card" aria-labelledby="proj2-title">
+          <img src="https://via.placeholder.com/1200x700" alt="Project Two screenshot">
+          <div class="card-body">
+            <h2 id="proj2-title">Project Two</h2>
+            <p>Performance-first marketing site with animations and scroll-aware features.</p>
+            <a class="card-link" href="#">Case study</a>
+          </div>
+        </article>
+
+        <article id="project-three" class="card project-card" aria-labelledby="proj3-title">
+          <img src="https://via.placeholder.com/1200x700" alt="Project Three screenshot">
+          <div class="card-body">
+            <h2 id="proj3-title">Project Three</h2>
+            <p>Responsive web app with offline-first capabilities and optimized bundle sizes.</p>
+            <a class="card-link" href="#">Repository</a>
+          </div>
+        </article>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Jaikanth R.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
